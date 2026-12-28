@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Le viewport rend le site lisible sur téléphone et tablette -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio personnel de Ayman Lamrini Alouahabi, étudiant en Développement Digital Full Stack.">
+  <title>Ayman Lamrini Alouahabi — Portfolio</title>
+
+  <!-- Feuille de style principale (chemin relatif) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== EN-TÊTE ET MENU ===================== -->
+  <header class="entete">
+    <div class="conteneur entete__interieur">
+
+      <!-- Logo : renvoie vers l'accueil -->
+      <a class="logo" href="#accueil">Ayman<span>.</span></a>
+
+      <!-- Bouton hamburger (visible seulement sur mobile) -->
+      <button class="bouton-menu" id="boutonMenu" type="button"
+              aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span class="bouton-menu__barre"></span>
+        <span class="bouton-menu__barre"></span>
+        <span class="bouton-menu__barre"></span>
+      </button>
+
+      <!-- Menu de navigation -->
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul class="menu__liste">
+          <li><a class="menu__lien" href="#accueil">Accueil</a></li>
+          <li><a class="menu__lien" href="#apropos">À propos</a></li>
+          <li><a class="menu__lien" href="#competences">Compétences</a></li>
+          <li><a class="menu__lien" href="#projets">Projets</a></li>
+          <li><a class="menu__lien" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== 1. ACCUEIL ===================== -->
+    <section class="section accueil" id="accueil">
+      <div class="conteneur accueil__grille">
+
+        <div class="accueil__texte">
+          <p class="etiquette">Portfolio personnel</p>
+          <h1 class="accueil__titre">
+            Bonjour, je suis <span class="texte-bleu">Ayman Lamrini Alouahabi</span>
+          </h1>
+          <p class="accueil__sous-titre">Étudiant en Développement Digital Full Stack</p>
+          <p class="accueil__description">
+            Je pratique le développement web en créant des sites simples, propres et
+            adaptés à tous les écrans. Ce portfolio est aussi mon premier projet
+            pour apprendre Git, GitHub et GitHub Pages.
+          </p>
+          <div class="accueil__actions">
+            <a class="bouton bouton--principal" href="#projets">Découvrir mes projets</a>
+            <a class="bouton bouton--secondaire" href="#contact">Me contacter</a>
+          </div>
+        </div>
+
+        <!-- Petite carte de présentation -->
+        <aside class="carte carte-profil" aria-label="Informations rapides">
+          <div class="carte-profil__avatar" aria-hidden="true">AL</div>
+          <h2 class="carte-profil__nom">Ayman Lamrini Alouahabi</h2>
+          <p class="carte-profil__role">Étudiant développeur web</p>
+          <ul class="carte-profil__infos">
+            <li><strong>Formation :</strong> 2ème année Développement Digital Full Stack</li>
+            <li><strong>École :</strong> OFPPT</li>
+            <li><strong>Ville :</strong> Oujda, Maroc</li>
+            <li><strong>E-mail :</strong> pvnegan@gmail.com</li>
+          </ul>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ===================== 2. À PROPOS ===================== -->
+    <section class="section" id="apropos">
+      <div class="conteneur">
+        <p class="etiquette">À propos</p>
+        <h2 class="section__titre">Qui suis-je ?</h2>
+
+        <div class="grille grille--apropos">
+          <article class="carte">
+            <h3 class="carte__titre">Mon parcours</h3>
+            <p>
+              Je m'appelle Ayman Lamrini Alouahabi. Je suis étudiant en 2ème année
+              Développement Digital Full Stack à l'OFPPT, à Oujda. J'apprends à créer
+              des sites web avec HTML, CSS et JavaScript.
+            </p>
+          </article>
+
+          <article class="carte">
+            <h3 class="carte__titre">Ce qui me motive</h3>
+            <p>
+              Le développement web et les nouvelles technologies me passionnent,
+              car ils permettent de transformer une idée en un projet concret.
+              J'aime comprendre comment un site fonctionne, de la première ligne
+              de code jusqu'à sa mise en ligne.
+            </p>
+          </article>
+
+          <article class="carte">
+            <h3 class="carte__titre">Mon objectif</h3>
+            <p>
+              Mon objectif professionnel est de devenir développeur web full-stack.
+              Pour cela, je continue à pratiquer le code et je découvre petit à petit
+              les outils DevOps : Git, GitHub, les tests automatiques et le déploiement.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. COMPÉTENCES ===================== -->
+    <section class="section" id="competences">
+      <div class="conteneur">
+        <p class="etiquette">Compétences</p>
+        <h2 class="section__titre">Ce que je découvre et pratique</h2>
+        <p class="section__intro">
+          Les technologies que j'étudie et que j'utilise dans mes projets.
+        </p>
+
+        <ul class="grille grille--competences">
+          <li class="carte competence">
+            <span class="competence__icone" aria-hidden="true">HTML</span>
+            <h3 class="competence__nom">HTML</h3>
+            <p class="competence__description">Structurer le contenu d'une page web.</p>
+          </li>
+          <li class="carte competence">
+            <span class="competence__icone" aria-hidden="true">CSS</span>
+            <h3 class="competence__nom">CSS</h3>
+            <p class="competence__description">Mettre en forme et adapter l'affichage.</p>
+          </li>
+          <li class="carte competence">
+            <span class="competence__icone" aria-hidden="true">JS</span>
+            <h3 class="competence__nom">JavaScript</h3>
+            <p class="competence__description">Rendre les pages interactives.</p>
+          </li>
+          <li class="carte competence">
+            <span class="competence__icone" aria-hidden="true">R</span>
+            <h3 class="competence__nom">React</h3>
+            <p class="competence__description">Créer des interfaces avec des composants.</p>
+          </li>
+          <li class="carte competence">
+            <span class="competence__icone" aria-hidden="true">PHP</span>
+            <h3 class="competence__nom">PHP</h3>
+            <p class="competence__description">Développer des pages dynamiques.</p>
+          </li>
+          <li class="carte competence">
+            <span class="competence__icone" aria-hidden="true">SQL</span>
+            <h3 class="competence__nom">MySQL</h3>
+            <p class="competence__description">Stocker et consulter des données.</p>
+          </li>
+          <li class="carte competence">
+            <span class="competence__icone" aria-hidden="true">GIT</span>
+            <h3 class="competence__nom">Git et GitHub</h3>
+            <p class="competence__description">Suivre les versions et partager le code.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 4. PROJETS ===================== -->
+    <section class="section" id="projets">
+      <div class="conteneur">
+        <p class="etiquette">Projets</p>
+        <h2 class="section__titre">Mes réalisations</h2>
+        <p class="section__intro">
+          Trois projets pour mettre en pratique ce que j'apprends.
+        </p>
+
+        <!--
+          TODO : les liens « Voir la démo » ci-dessous sont TEMPORAIRES.
+          Remplacez chaque adresse https://exemple.com/... par le vrai lien du projet.
+        -->
+        <div class="grille grille--projets">
+
+          <article class="carte projet">
+            <p class="projet__numero">Projet 01</p>
+            <h3 class="carte__titre">Portfolio personnel</h3>
+            <p>
+              Ce site : une page unique pour présenter mon profil, mes compétences
+              et mes projets. Réalisé avec HTML, CSS et JavaScript.
+            </p>
+            <ul class="projet__technologies" aria-label="Technologies utilisées">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <!-- Lien temporaire -->
+            <a class="bouton bouton--projet" href="https://exemple.com/demo-portfolio"
+               target="_blank" rel="noopener">Voir la démo</a>
+            <p class="projet__note">Lien temporaire — à remplacer</p>
+          </article>
+
+          <article class="carte projet">
+            <p class="projet__numero">Projet 02</p>
+            <h3 class="carte__titre">Application de gestion</h3>
+            <p>
+              Une petite application pour gérer des données simples : ajouter,
+              modifier et supprimer des enregistrements.
+            </p>
+            <ul class="projet__technologies" aria-label="Technologies utilisées">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>MySQL</li>
+            </ul>
+            <!-- Lien temporaire -->
+            <a class="bouton bouton--projet" href="https://exemple.com/demo-gestion"
+               target="_blank" rel="noopener">Voir la démo</a>
+            <p class="projet__note">Lien temporaire — à remplacer</p>
+          </article>
+
+          <article class="carte projet">
+            <p class="projet__numero">Projet 03</p>
+            <h3 class="carte__titre">Application web</h3>
+            <p>
+              Un projet web pour mettre en pratique le front-end et découvrir
+              les bases du back-end.
+            </p>
+            <ul class="projet__technologies" aria-label="Technologies utilisées">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+            </ul>
+            <!-- Lien temporaire -->
+            <a class="bouton bouton--projet" href="https://exemple.com/demo-application"
+               target="_blank" rel="noopener">Voir la démo</a>
+            <p class="projet__note">Lien temporaire — à remplacer</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. CONTACT ===================== -->
+    <section class="section contact" id="contact">
+      <div class="conteneur contact__contenu">
+        <p class="etiquette">Contact</p>
+        <h2 class="section__titre">Restons en contact</h2>
+        <p class="contact__texte">
+          Vous cherchez un stagiaire motivé ou vous voulez échanger sur le
+          développement web ? Écrivez-moi, je réponds avec plaisir.
+        </p>
+
+        <a class="bouton bouton--principal" href="mailto:pvnegan@gmail.com">Envoyer un e-mail</a>
+        <p class="contact__email">pvnegan@gmail.com</p>
+
+        <!--
+          TODO : remplacez les deux adresses ci-dessous par vos vrais profils.
+        -->
+        <div class="contact__liens">
+          <a class="lien-externe" href="https://github.com/votre-utilisateur"
+             target="_blank" rel="noopener">GitHub — @votre-utilisateur</a>
+          <a class="lien-externe" href="https://www.linkedin.com/in/votre-profil"
+             target="_blank" rel="noopener">LinkedIn — votre-profil</a>
+        </div>
+        <p class="contact__note">
+          Les adresses GitHub et LinkedIn sont des exemples : remplacez-les par les vôtres.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer class="pied">
+    <div class="conteneur pied__interieur">
+      <!-- L'année est remplie automatiquement par script.js -->
+      <p>© <span id="annee">2026</span> Ayman Lamrini Alouahabi — Portfolio personnel</p>
+      <p>Projet pédagogique · HTML, CSS et JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Bouton pour revenir en haut de la page (affiché par script.js) -->
+  <button class="bouton-haut" id="boutonHaut" type="button" aria-label="Revenir en haut de la page">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"></path>
+      <path d="M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <!-- Script principal (chemin relatif, placé à la fin du body) -->
+  <script src="js/script.js"></script>
+</body>
+</html>
